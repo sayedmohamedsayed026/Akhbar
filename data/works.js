@@ -56,6 +56,7 @@ export const team = [
   { name: { ar: "ليلى حداد", en: "Layla Haddad" }, role: { ar: "رئيسة قسم الأفلام الوثائقية", en: "Head of documentary" }, photo: "/media/team-layla.jpg" },
   { name: { ar: "نور عبد الرحمن", en: "Nour Abdelrahman" }, role: { ar: "الصوت والبودكاست", en: "Sound and podcast" }, photo: "/media/team-nour.jpg" },
   { name: { ar: "مريم فؤاد", en: "Mariam Fouad" }, role: { ar: "مونتيرة", en: "Editor" }, photo: "/media/team-mariam.jpg" },
+  { name: { ar: "سلمى فتحي", en: "Salma Fathy" }, role: { ar: "الإنتاج والتنسيق", en: "Production" }, photo: "/media/team-salma.jpg" },
 ];
 
 export const published = () => works.filter((w) => w.published);
